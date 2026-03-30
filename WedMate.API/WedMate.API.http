@@ -1,0 +1,6 @@
+@WedMate.API_HostAddress = http://localhost:5160
+
+GET {{WedMate.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
